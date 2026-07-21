@@ -17,14 +17,14 @@
     "expo": "^32.0.6",
     "expo-file-system": "^2.0.0",
     "react": "16.6.3",
-    "react-native": "0.57.8",
+    "react-native": "0.86.0",
     "react-native-config": "0.11.7",
     "react-native-elements": "^1.1.0",
     "react-native-vector-icons": "^6.4.2",
     "react-navigation": "2.7.0"
   },
   "devDependencies": {
-    "babel-preset-expo": "^5.0.0",
+    "babel-preset-expo": "^57.0.3",
     "metro-react-native-babel-preset": "0.51.1",
     "react-test-renderer": "16.6.3"
   },
